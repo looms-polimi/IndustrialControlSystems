@@ -1,9 +1,12 @@
 within IndustrialControlSystems.MathOperations;
 package IntegerType "Integer mathematical operations"
-  extends Modelica.Icons.TypeInteger;
+  extends Modelica.Icons.Package;
 
 
-  annotation (Documentation(
+  annotation (Icon(graphics={Text(
+          extent={{-80,80},{80,-80}},
+          textColor={128,128,128},
+          textString="I")}), Documentation(
 info="
   <HTML>
   <h4>Description</h4>
